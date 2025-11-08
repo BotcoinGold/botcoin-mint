@@ -1,0 +1,27 @@
+(variant {
+  Init = record {
+    token_name = "Botcoin";
+    token_symbol = "BOT";
+    minting_account = record { owner = principal "d7wdj-roqas-542fp-bcqej-2e6bc-hxpw7-zbjks-xfnss-cevuf-7gmmm-hae" };
+    initial_balances = vec {
+      record {
+        record { owner = principal "d7wdj-roqas-542fp-bcqej-2e6bc-hxpw7-zbjks-xfnss-cevuf-7gmmm-hae" };
+        2100000000000000;
+      };
+    };
+    metadata = vec {
+      record { key = "logo_url"; value = "https://raw.githubusercontent.com/BotcoinGold/botcoin-sns/70e9a7a0152d437881d64ce069185dc967bbb988/token.png" };
+      record { key = "description"; value = "Botcoin – EB8 Mining Token" };
+      record { key = "homepage"; value = "https://botcoin.gold" };
+    };
+    transfer_fee = 10_000;
+    decimals = opt 8;
+    archive_options = record {
+      trigger_threshold = 2000;
+      num_blocks_to_archive = 1000;
+      controller_id = principal "d7wdj-roqas-542fp-bcqej-2e6bc-hxpw7-zbjks-xfnss-cevuf-7gmmm-hae";
+    };
+    feature_flags = opt record { icrc2 = true };
+  }
+})
+

@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "icrc2_ledger": {
+      "type": "custom",
+      "candid": "wasm/ledger.did",
+      "wasm": "wasm/icrc2_ledger.wasm"
+    },
+    "icrc2_index": {
+      "type": "custom",
+      "candid": "wasm/index-ng.did",
+      "wasm": "wasm/icrc2_index.wasm"
+    },
+    "icrc2_archive": {
+      "type": "custom",
+      "candid": "wasm/archive.did",
+      "wasm": "wasm/icrc2_archive.wasm"
+    }
+  },
+  "defaults": {
+    "build": {
+      "packtool": "",
+      "args": ""
+    }
+  },
+  "version": 1
+}
